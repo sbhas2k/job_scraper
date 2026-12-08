@@ -29,7 +29,7 @@
 job_scraper/
 ├── main.py                     # Entry point / orchestrator
 ├── config.py                   # ALL configuration (single source of truth)
-├── .env                        # Environment variables / secrets
+├── .env.example                # Environment template (copy to .env; .env is git-ignored)
 ├── requirements.txt
 │
 ├── scrapers/
@@ -85,8 +85,8 @@ playwright install chromium
 ### 2. Configure
 
 ```bash
-# Copy the env template
-cp .env .env.local   # or just edit .env directly
+# Copy the env template (.env is git-ignored, so your key stays local)
+cp .env.example .env
 
 # Set your Gemini API key
 # Get one free at: https://aistudio.google.com/app/apikey
